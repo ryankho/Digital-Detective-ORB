@@ -1,0 +1,37 @@
+{
+  "query_size": [
+    1200,
+    928
+  ],
+  "scene_size": [
+    1200,
+    900
+  ],
+  "keypoints_query": 2000,
+  "keypoints_scene": 2000,
+  "raw_matches": 2000,
+  "good_matches_ratio_test": 157,
+  "ransac_inliers": 131,
+  "ransac_outliers": 26,
+  "inlier_ratio": 0.834,
+  "mean_hamming_distance_good": 33.52,
+  "object_located": true,
+  "bounding_box": [
+    [
+      47,
+      278
+    ],
+    [
+      663,
+      187
+    ],
+    [
+      837,
+      995
+    ],
+    [
+      166,
+      1135
+    ]
+  ]
+}
